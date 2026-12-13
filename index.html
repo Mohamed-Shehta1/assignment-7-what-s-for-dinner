@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="./css/all.min.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand">
+        <div class="brand-logo">
+          <i class="fa-solid fa-utensils"></i>
+        </div>
+        <div class="brand-text">
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Bookmarks"><i class="fa-solid fa-bookmark"></i></button>
+        <button class="icon-btn" aria-label="History"><i class="fa-solid fa-clock-rotate-left"></i></button>
+        <button class="icon-btn" aria-label="Settings"><i class="fa-solid fa-gear"></i></button>
+        <img
+          src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+          alt="User Avatar"
+          class="avatar"
+        />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="recipe-card">
+
+      <div class="recipe-media">
+        <img id="mealImage" src="" alt="Meal Image" />
+
+        <div class="rating-pill">
+          <i class="fa-solid fa-star"></i>
+          <strong id="mealRating">4.7</strong>
+          <span id="mealReviews">(267 reviews)</span>
+        </div>
+
+        <div class="stats-card">
+          <div class="stat-item">
+            <i class="fa-solid fa-clock orange-icon"></i>
+            <span class="stat-label">Prep Time</span>
+            <strong id="prepTime">15 min</strong>
+          </div>
+          <div class="stat-item">
+            <i class="fa-solid fa-fire-burner red-icon"></i>
+            <span class="stat-label">Cook Time</span>
+            <strong id="cookTime">60 min</strong>
+          </div>
+          <div class="stat-item">
+            <i class="fa-solid fa-users blue-icon"></i>
+            <span class="stat-label">Servings</span>
+            <strong id="servings">4 people</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="recipe-content">
+
+        <div class="recipe-header">
+          <div>
+            <div class="tags">
+              <span id="mealDifficulty" class="tag tag-green">Intermediate</span>
+              <span id="mealCategory" class="tag tag-blue">Mediterranean</span>
+            </div>
+            <h2 id="mealTitle" class="recipe-title">French Onion Soup</h2>
+            <p id="mealSubtitle" class="recipe-subtitle">Rich beef broth with caramelized onions and melted cheese</p>
+          </div>
+
+          <div class="card-actions">
+            <button class="square-btn" aria-label="Save Recipe"><i class="fa-solid fa-bookmark"></i></button>
+            <button class="square-btn" aria-label="Share Recipe"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+
+        <div id="timeWarning" class="warning-box">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <div>
+            <strong>Extended Preparation Time</strong>
+            <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+          </div>
+        </div>
+
+        <div class="tabs-nav">
+          <button class="tab-btn active" data-tab="ingredients">
+            <i class="fa-solid fa-list-ul"></i> Ingredients
+          </button>
+          <button class="tab-btn" data-tab="instructions">
+            <i class="fa-solid fa-book-open"></i> Instructions
+          </button>
+          <button class="tab-btn" data-tab="nutrition">
+            <i class="fa-solid fa-chart-pie"></i> Nutrition
+          </button>
+          <button class="tab-btn" data-tab="tips">
+            <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+          </button>
+        </div>
+
+        <div class="tabs-body">
+
+          <div id="tab-ingredients" class="tab-panel active">
+            <ul id="ingredientsList" class="ingredients-box"></ul>
+          </div>
+
+          <div id="tab-instructions" class="tab-panel">
+            <ol id="instructionsList" class="instructions-list"></ol>
+          </div>
+
+          <div id="tab-nutrition" class="tab-panel">
+            <div class="nutrition-grid">
+              <div class="nutri-card">
+                <div class="nutri-left">
+                  <span class="nutri-icon bg-orange"><i class="fa-solid fa-fire"></i></span>
+                  <span>Calories</span>
+                </div>
+                <strong id="nutriCalories">380 kcal</strong>
+              </div>
+
+              <div class="nutri-card">
+                <div class="nutri-left">
+                  <span class="nutri-icon bg-blue"><i class="fa-solid fa-dumbbell"></i></span>
+                  <span>Protein</span>
+                </div>
+                <strong id="nutriProtein">18g</strong>
+              </div>
+
+              <div class="nutri-card">
+                <div class="nutri-left">
+                  <span class="nutri-icon bg-yellow"><i class="fa-solid fa-wheat-awn"></i></span>
+                  <span>Carbohydrates</span>
+                </div>
+                <strong id="nutriCarbs">36g</strong>
+              </div>
+
+              <div class="nutri-card">
+                <div class="nutri-left">
+                  <span class="nutri-icon bg-red"><i class="fa-solid fa-droplet"></i></span>
+                  <span>Fat</span>
+                </div>
+                <strong id="nutriFat">18g</strong>
+              </div>
+
+              <div class="nutri-card">
+                <div class="nutri-left">
+                  <span class="nutri-icon bg-green"><i class="fa-solid fa-seedling"></i></span>
+                  <span>Fiber</span>
+                </div>
+                <strong id="nutriFiber">4g</strong>
+              </div>
+
+              <div class="nutri-card">
+                <div class="nutri-left">
+                  <span class="nutri-icon bg-pink"><i class="fa-solid fa-cube"></i></span>
+                  <span>Sodium</span>
+                </div>
+                <strong id="nutriSodium">980mg</strong>
+              </div>
+            </div>
+          </div>
+
+          <div id="tab-tips" class="tab-panel">
+            <ul id="tipsList" class="tips-list"></ul>
+          </div>
+
+        </div>
+
+        <div class="card-footer">
+          <button id="randomBtn" class="try-btn">
+            <i class="fa-solid fa-arrows-rotate"></i> Try Another Recipe
+          </button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+
+</body>
+
+</html>
